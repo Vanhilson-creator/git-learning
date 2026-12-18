@@ -6,7 +6,8 @@ def calculate(a, b):
 def subtract(a, b):
     return a - b
 
-def multiply(a, b):
+def calculate(a, b):
+    print("Performing multiplication")
     return a*b
 
 def division(a, b):
