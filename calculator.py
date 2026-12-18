@@ -1,4 +1,5 @@
-def add(a, b):
+def calculate(a, b):
+    print("Performing addition")
     return a + b
 
 
